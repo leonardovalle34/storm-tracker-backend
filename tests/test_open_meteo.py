@@ -54,7 +54,7 @@ class GetForecastParamsTest(unittest.TestCase):
             "apparent_temperature_max",
         ):
             self.assertIn(var, params["daily"])
-        self.assertEqual(params["current"], ["temperature_2m", "weather_code", "wind_speed_10m"])
+        self.assertEqual(params["current"], ["temperature_2m","apparent_temperature", "weather_code", "wind_speed_10m"])
 
 
 if __name__ == "__main__":
